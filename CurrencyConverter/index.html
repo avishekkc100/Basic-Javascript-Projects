@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Currency Converter</h1>
+    <div class="container">
+        <div class="From">
+            <h2>From</h2>
+            <div class="select-country">
+                <div class="flagFrom">
+                    <img src="https://flagsapi.com/US/flat/64.png" alt="">
+                </div>
+                    <select id="from-currency">
+                        
+                    </select>
+                </div>
+
+            <div class="enter-amount">
+                <input type="number" id="from-amount" placeholder="Enter amount">
+            </div>
+        </div>
+
+        <div class="sign"><img src="exchange.png" alt="ExchangeSign"></div>
+
+        <div class="To">
+            <h2>To</h2>
+            <div class="select-country">
+               <div class="flagTo">
+                    <img src="https://flagsapi.com/NP/flat/64.png" alt="">
+                </div>
+                <select id="to-currency">
+                    
+                </select>
+            </div>
+
+            <div class="converted-amount">
+                <input type="number" id="to-amount" placeholder="Converted amount" readonly>
+            </div>
+
+        </div>
+    </div>
+    <!-- <button class="convert">Convert</button> -->
+
+
+
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

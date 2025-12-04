@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+body{
+    
+    background-color: edede9;
+    color: #333;
+    padding: 20px;
+    text-align: center;
+}
+h1{
+   color: #FB5607;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 82px;
+    /* background-color: aqua; */
+    margin: 2rem;
+    padding: 1rem;
+}
+
+.select-country{
+   
+    /* padding: 1rem; */
+    display: flex;
+    border: 2px solid;
+    margin: 2rem;
+    border-radius: 5px;
+}
+select{
+    border: none;
+}
+
+
+select, input{
+    padding: 0.5rem;
+    font-size: 1rem;
+    width: 15rem;
+    border-radius: 5px;
+    
+}
+input{
+    padding: 1rem;
+    width: 19rem;
+    border:2px solid
+}
+
+.sign img{
+    height: 2rem;
+}
+
+.convert{
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    border:3px solid;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.convert:hover{
+    opacity: 0.5;
+}
+
+.enter-amount input{
+    color: red;
+    font-weight: bold;
+}
+
+.converted-amount input{
+    color: green;
+    font-weight: bold;
+}
